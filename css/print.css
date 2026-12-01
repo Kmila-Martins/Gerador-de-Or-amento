@@ -1,0 +1,36 @@
+/* css/print.css */
+@media print {
+  @page {
+    margin: 0;
+    size: A4;
+  }
+
+  body {
+    visibility: hidden;
+    background: white;
+  }
+
+  .preview-section,
+  .folha-a4 {
+    visibility: visible;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none;
+    transform: none;
+    margin: 0;
+    padding: 15mm;
+    min-height: auto;
+  }
+
+  .folha-a4::before {
+    display: none;
+  }
+
+  .top-bar,
+  .form-section,
+  .btn {
+    display: none !important;
+  }
+}
